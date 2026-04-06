@@ -1,0 +1,10 @@
+fastapi==0.135.1
+uvicorn[standard]==0.42.0
+sqlalchemy==2.0.48
+aiomysql==0.3.2
+pydantic==2.12.5
+python-dotenv==1.2.2
+streamlit==1.55.0
+openai==2.26.0
+requests==2.32.5
+python-dotenv==1.2.2
